@@ -7,5 +7,5 @@ Welcome to the programing_bitcoin wiki!
 
 ・
 
-###sublime package for python
+### sublime package for python  
 ・https://packagecontrol.io/packages/Anaconda
