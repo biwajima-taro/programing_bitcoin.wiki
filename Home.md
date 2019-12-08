@@ -10,3 +10,4 @@ Welcome to the programing_bitcoin wiki!
 
 ### sublime package for python  
 ・https://packagecontrol.io/packages/Anaconda
+https://liginc.co.jp/web/js/73704/2
