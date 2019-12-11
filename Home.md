@@ -17,7 +17,6 @@ python上級編。
 pycharmが有名ですが、動作が重くなりがちなのでsublimeがおすすめです。下記のpackageをインストールしてあげれば、pycharmと同じくらい
 便利に書ける
 ### sublime package  
-・(Anaconda)[https://packagecontrol.io/packages/Anaconda
-https://liginc.co.jp/web/js/73704/2] 
+・(Anaconda)[https://packagecontrol.io/packages/Anaconda] 
 ・pep8  
 ・
