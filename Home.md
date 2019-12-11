@@ -2,7 +2,7 @@ Welcome to the programing_bitcoin wiki!
 ## python books　　
 ### 文法編
 (1)[Pythonスタートブック](https://www.amazon.co.jp/Python%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF-%E5%A2%97%E8%A3%9C%E6%94%B9%E8%A8%82%E7%89%88-%E8%BE%BB-%E7%9C%9F%E5%90%BE/dp/4774196436/ref=sr_1_1?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&keywords=python+%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88&qid=1576060605&sr=8-1)  
-プログラミング未経験者が,pythonを始めるのに最適。ほかの言語をすでに使える人でpythonはまだ、という場合は(2)へ。
+プログラミング未経験者が,pythonを始めるのに最適。ほかの言語をすでに使える人でpythonはまだ、という場合は(2)へ  
 (2)[入門 Python 3](https://www.amazon.co.jp/%E5%85%A5%E9%96%80-Python-3-Bill-Lubanovic/dp/4873117380/ref=sr_1_1?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&keywords=python3&qid=1576060539&sr=8-1)  
 こちらも入門書だが、(1)の次によむとよい。扱う内容がより広範。(※1)
 ※例えば(1)で扱っていないようなwebフレームワーク、db,正規表現などを扱う。
